@@ -1,0 +1,502 @@
+[
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-08-20"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-08-21"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-08-22"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-08-23"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-08-24"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-08-25"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-08-26"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-08-27"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-08-28"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-08-29"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-08-30"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-08-31"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-09-01"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-09-02"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-09-03"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-09-04"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-09-05"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-09-06"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-09-07"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-09-08"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-09-09"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-09-10"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-09-11"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-09-12"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-09-13"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-09-14"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-09-15"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-09-16"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-09-17"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-09-18"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-09-19"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-09-20"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-09-21"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-09-22"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-09-23"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-09-24"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-09-25"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-09-26"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-09-27"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-09-28"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-09-29"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-09-30"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-10-01"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-10-02"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-10-03"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-10-04"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-10-05"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-10-06"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-10-07"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-10-08"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-10-09"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-10-10"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-10-11"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-10-12"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-10-13"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-10-14"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-10-15"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-10-16"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-10-17"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-10-18"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-10-19"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-10-20"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-10-21"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-10-22"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-10-23"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-10-24"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-10-25"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-10-26"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-10-27"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-10-28"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-10-29"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-10-30"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-10-31"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-11-01"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-11-02"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-11-03"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-11-04"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-11-05"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-11-06"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-11-07"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-11-08"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-11-09"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-11-10"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-11-11"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-11-12"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-11-13"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-11-14"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-11-15"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-11-16"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-11-17"
+  },
+  {
+    "amount": 10,
+    "type": "invoice",
+    "date": "2020-11-18"
+  },
+  {
+    "amount": 20,
+    "type": "debit",
+    "date": "2020-11-19"
+  },
+  {
+    "amount": 30,
+    "type": "invoice",
+    "date": "2020-11-20"
+  },
+  {
+    "amount": 40,
+    "type": "debit",
+    "date": "2020-11-21"
+  },
+  {
+    "amount": 50,
+    "type": "invoice",
+    "date": "2020-11-22"
+  },
+  {
+    "amount": 60,
+    "type": "debit",
+    "date": "2020-11-23"
+  },
+  {
+    "amount": 70,
+    "type": "invoice",
+    "date": "2020-11-24"
+  },
+  {
+    "amount": 80,
+    "type": "debit",
+    "date": "2020-11-25"
+  },
+  {
+    "amount": 90,
+    "type": "invoice",
+    "date": "2020-11-26"
+  },
+  {
+    "amount": 100,
+    "type": "debit",
+    "date": "2020-11-27"
+  }
+]
